@@ -1,0 +1,34 @@
+/* Monokrom Base Styles (Pelengkap Tailwind CSS) */
+:root {
+    --mono-white: #ffffff;
+    --mono-light: #f4f4f5;   /* zinc-100 */
+    --mono-border: #e4e4e7;  /* zinc-200 */
+    --mono-muted: #71717a;   /* zinc-500 */
+    --mono-dark: #18181b;    /* zinc-900 */
+    --mono-black: #09090b;   /* zinc-950 */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--mono-white);
+    color: var(--mono-dark);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Efek zoom halus pada foto produk */
+.product-img-zoom {
+    transition: transform 0.4s ease;
+}
+.group:hover .product-img-zoom {
+    transform: scale(1.04);
+}
